@@ -1,0 +1,18 @@
+{
+  "name": "nossa-promotora-clt-multibancos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP web para gestão de clientes e consultas de elegibilidade CLT multibancos",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "pg": "^8.13.1"
+  }
+}
